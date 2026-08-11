@@ -1,4 +1,4 @@
-# fpga
+# tangnano9k-fpga
 Tang Nano 9K (Gowin GW1NR-9C) で FPGA を学ぶ練習プロジェクト。
 オープンソースツールチェーン（Yosys / nextpnr / apicula）を使用。
 
